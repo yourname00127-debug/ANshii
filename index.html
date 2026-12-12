@@ -272,6 +272,10 @@ h1,h2{color:#f4e9df}.italic{color:#dfa8bf}
 .letter-paper p:first-child{color:#8a6248!important}
 .letter-paper button{color:#251a2d!important}
 @media(max-width:600px){.letter-paper{padding:22px 20px;font-size:15px;line-height:1.65}.letter-paper h2{font-size:27px!important;margin:6px 0 12px!important}}
+/* Contrast accessibility patch: keep content legible beneath the letter overlay */
+.final-page .magic-card p{color:#403647!important;opacity:1!important}
+.final-page .gift-reveal{color:#35283b!important}
+.final-page .final-hero p,.finale-screen p{opacity:1;color:#f0e4ee}
 </style></head>
 <body>
 <div class="portal-screen" id="portalScreen" aria-label="Anshika's magical birthday garden">
@@ -463,7 +467,3 @@ document.getElementById('openGift').addEventListener('click',()=>{document.getEl
 const letterModal=document.getElementById('letterModal');document.getElementById('openLetter').addEventListener('click',()=>letterModal.classList.add('open'));document.getElementById('closeLetter').addEventListener('click',()=>letterModal.classList.remove('open'));letterModal.addEventListener('click',e=>{if(e.target===letterModal)letterModal.classList.remove('open')});
 document.getElementById('finaleButton').addEventListener('click',()=>{const c=document.getElementById('confetti');c.classList.remove('burst');void c.offsetWidth;c.classList.add('burst');document.getElementById('finaleMessage').textContent='May this birthday be the beginning of a beautiful year.';});
 </script></body></html>
-/* Contrast accessibility patch: keep content legible beneath the letter overlay */
-.final-page .magic-card p{color:#403647!important;opacity:1!important}
-.final-page .gift-reveal{color:#35283b!important}
-.final-page .final-hero p,.finale-screen p{opacity:1;color:#f0e4ee}
